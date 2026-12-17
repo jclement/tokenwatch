@@ -65,7 +65,7 @@ export function WhereItWent({ t }: { t: TokenTotals }) {
           ))}
           <p className="pt-1 text-faint">
             Costs are <span className="text-ink">sticker price</span> — the retail value of these tokens at
-            à-la-carte API rates. On a subscription you didn't pay this; it's what you consumed.
+            à-la-carte API rates, in US dollars. On a subscription you didn't pay this; it's what you consumed.
           </p>
         </div>
       )}

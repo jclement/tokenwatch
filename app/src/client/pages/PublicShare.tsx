@@ -69,7 +69,7 @@ export function PublicShare() {
           >
             🔥 Track your own with TokenWatch
           </Link>
-          <p className="mt-3 text-[11px] text-faint">Sticker-price totals from Claude Code &amp; Codex usage.</p>
+          <p className="mt-3 text-[11px] text-faint">Sticker-price totals from Claude Code &amp; Codex usage. All amounts in US dollars.</p>
         </div>
       </div>
     </div>

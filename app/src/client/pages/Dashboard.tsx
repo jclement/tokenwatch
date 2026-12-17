@@ -37,7 +37,7 @@ export function Dashboard() {
       ) : (
         <>
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <StatCard title="Total Damage" value={fmtMoney(view.grandCost)} subtitle={sarcasm.verdict(view.grandCost, seed)} accent="mint" glow>
+            <StatCard title="Total Damage (USD)" value={fmtMoney(view.grandCost)} subtitle={sarcasm.verdict(view.grandCost, seed)} accent="mint" glow>
               <div className="mt-3 opacity-80" title="Last 30 active days">
                 <Sparkline values={last30.map((d) => d.cost)} color="#66f2bd" />
               </div>

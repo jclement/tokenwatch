@@ -65,7 +65,7 @@ export function GroupDetailPage() {
       )}
 
       <div className="grid grid-cols-2 gap-4">
-        <StatCard title="Group damage" value={fmtMoney(g.totalCost)} subtitle="Combined sticker price across all members." accent="mint" glow />
+        <StatCard title="Group damage (USD)" value={fmtMoney(g.totalCost)} subtitle="Combined sticker price across all members." accent="mint" glow />
         <StatCard title="Group tokens" value={fmtTokens(g.totalTokens)} subtitle="Collective context consumed." accent="cyan" />
       </div>
 
@@ -77,7 +77,7 @@ export function GroupDetailPage() {
               <tr className="text-left text-[11px] uppercase tracking-wide text-faint">
                 <th className="py-2 pr-2">#</th>
                 <th className="py-2 pr-2">Member</th>
-                <th className="py-2 pr-2 text-right">Damage</th>
+                <th className="py-2 pr-2 text-right">Damage (USD)</th>
                 <th className="py-2 pr-2 text-right">Tokens</th>
                 <th className="hidden py-2 pr-2 text-right sm:table-cell">Streak</th>
                 <th className="hidden py-2 pr-2 text-right sm:table-cell">🤬</th>

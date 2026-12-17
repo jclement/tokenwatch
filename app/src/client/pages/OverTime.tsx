@@ -71,7 +71,7 @@ export function OverTime() {
               <tr className="border-b border-white/[0.06] text-[11px] uppercase tracking-wider text-faint">
                 <th className="px-2 py-2 text-left font-medium">Day</th>
                 <th className="w-[40%] px-2 py-2" />
-                <th className="px-2 py-2 text-right font-medium">Cost</th>
+                <th className="px-2 py-2 text-right font-medium">Cost (USD)</th>
                 <th className="px-2 py-2 text-right font-medium">Tokens</th>
                 <th className="hidden px-2 py-2 text-right font-medium md:table-cell">Output</th>
                 <th className="hidden px-2 py-2 text-right font-medium md:table-cell">Cache R</th>

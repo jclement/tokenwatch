@@ -44,6 +44,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <div className="mx-auto max-w-6xl p-4 sm:p-6">
             {FILTERED.has(location.pathname) && <FilterBar />}
             {children}
+            <p className="mt-6 text-center text-[11px] text-faint">All costs are in US dollars (USD), at API sticker price.</p>
           </div>
         </div>
       </div>

@@ -367,7 +367,7 @@ export function Heatmap({
 type Col = "label" | "cost" | "tokens" | "input" | "cacheCreate" | "cacheRead" | "output" | "rate";
 
 const COLS: { key: Col; label: string; hint?: string; wide?: boolean }[] = [
-  { key: "cost", label: "Cost" },
+  { key: "cost", label: "Cost (USD)" },
   { key: "tokens", label: "Tokens" },
   { key: "input", label: "Input", wide: true },
   { key: "cacheCreate", label: "Cache W", hint: "Cache writes", wide: true },

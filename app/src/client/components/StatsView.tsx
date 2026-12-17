@@ -12,7 +12,7 @@ export function PublicStatsView({ data }: { data: PublicStats }) {
   return (
     <div className="space-y-4">
       <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        <StatCard title="Total Damage" value={fmtMoney(data.grandCost)} accent="mint" glow />
+        <StatCard title="Total Damage (USD)" value={fmtMoney(data.grandCost)} accent="mint" glow />
         <StatCard title="Total Tokens" value={fmtTokens(totalTokens(g))} accent="cyan" />
         <StatCard title="Active Days" value={`${data.activeDays}`} accent="amber" />
         <StatCard title="Longest Streak" value={`${data.streak.longest}d`} accent="coral" />
